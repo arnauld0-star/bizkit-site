@@ -86,7 +86,6 @@
     --shadow-card: 0 1px 2px rgba(15, 23, 42, 0.04), 0 8px 24px -8px rgba(15, 23, 42, 0.08);
     --shadow-card-hover: 0 4px 12px rgba(15, 23, 42, 0.06), 0 18px 36px -12px rgba(15, 118, 110, 0.14);
     --shadow-phone: 0 24px 60px -16px rgba(15, 23, 42, 0.2), 0 4px 16px -4px rgba(15, 118, 110, 0.12);
-    --shadow-float: 0 10px 28px -8px rgba(15, 23, 42, 0.16);
     --ease-spring: cubic-bezier(0.22, 1, 0.36, 1);
   }
 }
@@ -595,41 +594,36 @@
   .phone-stage {
     position: relative;
     display: flex;
-    justify-content: center;
-    padding-block: 10px;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    padding-block: 6px;
     animation: heroReveal 0.75s 0.08s var(--ease-spring) both;
   }
 
-  .stage-float {
-    position: absolute;
-    z-index: 4;
+  .stage-pills {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    z-index: 3;
+  }
+
+  .stage-pill {
     display: inline-flex;
     align-items: center;
-    gap: 8px;
-    padding: 8px 14px;
+    gap: 7px;
+    padding: 6px 13px;
     border-radius: var(--radius-pill);
-    background-color: rgba(255, 255, 255, 0.9);
-    -webkit-backdrop-filter: blur(14px);
-    backdrop-filter: blur(14px);
+    background-color: rgba(255, 255, 255, 0.92);
+    -webkit-backdrop-filter: blur(12px);
+    backdrop-filter: blur(12px);
     border: 1px solid rgba(15, 23, 42, 0.09);
-    box-shadow: var(--shadow-float);
+    box-shadow: var(--shadow-card);
     font-size: 0.75rem;
     font-weight: 700;
     color: var(--ink-primary);
-    pointer-events: none;
     white-space: nowrap;
-  }
-
-  .stage-float--top {
-    top: 32px;
-    right: -12px;
-    animation: floatGentle 6s ease-in-out infinite;
-  }
-
-  .stage-float--bottom {
-    bottom: 44px;
-    left: -14px;
-    animation: floatGentle 7s 1.2s ease-in-out infinite;
   }
 
   .stage-float__dot {
@@ -647,12 +641,6 @@
   .stage-float__dot--amber {
     background-color: var(--brand-amber);
     box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.22);
-  }
-
-  @media (max-width: 1120px) {
-    .stage-float {
-      display: none;
-    }
   }
 
   .phone-frame {
@@ -1641,16 +1629,6 @@
   to {
     opacity: 1;
     transform: translateY(0);
-  }
-}
-
-@keyframes floatGentle {
-  0%,
-  100% {
-    transform: translateY(0);
-  }
-  50% {
-    transform: translateY(-6px);
   }
 }
 

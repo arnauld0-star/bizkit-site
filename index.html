@@ -34,7 +34,7 @@
   <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
   <link rel="manifest" href="./site.webmanifest" />
 
-  <link rel="stylesheet" href="./styles.css" />
+  <link rel="stylesheet" href="./styles.css?v=1.4.2" />
 </head>
 <body>
   <a class="skip-link" href="#main-content">Aller au contenu principal</a>
@@ -121,13 +121,15 @@
         </div>
 
         <aside class="col-5 phone-stage" aria-label="Démonstrateur interactif de BizKit">
-          <div class="stage-float stage-float--top" aria-hidden="true">
-            <span class="stage-float__dot stage-float__dot--emerald"></span>
-            <span>Données 100 % locales</span>
-          </div>
-          <div class="stage-float stage-float--bottom" aria-hidden="true">
-            <span class="stage-float__dot stage-float__dot--amber"></span>
-            <span>Devis PDF instantané</span>
+          <div class="stage-pills" aria-hidden="true">
+            <span class="stage-pill">
+              <span class="stage-float__dot stage-float__dot--emerald"></span>
+              <span>Données 100 % locales</span>
+            </span>
+            <span class="stage-pill">
+              <span class="stage-float__dot stage-float__dot--amber"></span>
+              <span>Devis PDF instantané</span>
+            </span>
           </div>
           <div class="phone-frame" id="phone-frame">
             <div class="phone-topbar">
@@ -742,6 +744,6 @@
     </div>
   </footer>
 
-  <script src="./app.js" defer></script>
+  <script src="./app.js?v=1.4.2" defer></script>
 </body>
 </html>
