@@ -89,10 +89,12 @@
     var toggleButton = document.getElementById('phone-theme-toggle');
     if (!phoneFrame || !toggleButton) return;
 
+    var toggleLabel = document.getElementById('phone-theme-label') || toggleButton;
+
     toggleButton.addEventListener('click', function () {
       var isDarkNow = phoneFrame.classList.toggle('phone-frame--dark');
       toggleButton.setAttribute('aria-pressed', String(isDarkNow));
-      toggleButton.textContent = isDarkNow ? 'Clair' : 'Sombre';
+      toggleLabel.textContent = isDarkNow ? 'Clair' : 'Sombre';
     });
   }
 
@@ -103,10 +105,14 @@
     var tabPanels = Array.prototype.slice.call(
       document.querySelectorAll('.phone-screen [role="tabpanel"]')
     );
+    var bottomNavButtons = Array.prototype.slice.call(
+      document.querySelectorAll('.phone-bottom-nav [data-sync-tab]')
+    );
     if (tabButtons.length === 0 || tabPanels.length === 0) return;
 
     function activateTab(targetTab, shouldFocus) {
       var targetPanelId = targetTab.getAttribute('aria-controls');
+      var targetKey = targetTab.id.replace('tab-', '');
 
       tabButtons.forEach(function (tab) {
         var isActive = tab === targetTab;
@@ -116,6 +122,16 @@
 
       tabPanels.forEach(function (panel) {
         panel.hidden = panel.id !== targetPanelId;
+      });
+
+      bottomNavButtons.forEach(function (navButton) {
+        var isCurrent = navButton.getAttribute('data-sync-tab') === targetKey;
+        navButton.classList.toggle('is-active', isCurrent);
+        if (isCurrent) {
+          navButton.setAttribute('aria-current', 'page');
+        } else {
+          navButton.removeAttribute('aria-current');
+        }
       });
 
       if (shouldFocus) {
@@ -147,6 +163,16 @@
       });
       tab.addEventListener('keydown', function (event) {
         handleTabKeydown(event, index);
+      });
+    });
+
+    bottomNavButtons.forEach(function (navButton) {
+      navButton.addEventListener('click', function () {
+        var targetKey = navButton.getAttribute('data-sync-tab');
+        var matchingTab = document.getElementById('tab-' + targetKey);
+        if (matchingTab) {
+          activateTab(matchingTab, false);
+        }
       });
     });
 
