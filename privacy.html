@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta name="theme-color" content="#0F766E" />
+  <meta name="robots" content="index, follow" />
+  <title>Politique de confidentialité — BizKit v1.4.0</title>
+  <meta name="description" content="Politique de confidentialité de BizKit (com.arnauld.bizkit) : stockage SQLite local, coffre Android Keystore, permissions bloquées, Loi 2017-20 Bénin et RGPD." />
+  <link rel="canonical" href="https://arnauld0-star.github.io/bizkit-site/privacy.html" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:locale" content="fr_FR" />
+  <meta property="og:site_name" content="BizKit" />
+  <meta property="og:title" content="Politique de confidentialité — BizKit v1.4.0" />
+  <meta property="og:description" content="Politique de confidentialité de BizKit : traitement 100 % local, permissions Android bloquées et conformité Loi 2017-20 Bénin / RGPD." />
+  <meta property="og:url" content="https://arnauld0-star.github.io/bizkit-site/privacy.html" />
+  <meta property="og:image" content="https://arnauld0-star.github.io/bizkit-site/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="BizKit — Boîte à outils pro 100 % hors ligne" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Politique de confidentialité — BizKit v1.4.0" />
+  <meta name="twitter:description" content="Traitement 100 % local sur votre appareil, coffre matériel, zéro publicité et permissions minimales." />
+  <meta name="twitter:image" content="https://arnauld0-star.github.io/bizkit-site/og-image.png" />
+
+  <link rel="icon" href="./favicon.ico" sizes="48x48" />
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+  <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="./favicon-16.png" />
+  <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+  <link rel="manifest" href="./site.webmanifest" />
+
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Aller au contenu principal</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="./" aria-label="BizKit — Retour à l'accueil">
+        <img
+          class="brand-logo"
+          src="./assets/bizkit-logo-horizontal-color.svg"
+          alt="BizKit"
+          width="148"
+          height="51"
+        />
+      </a>
+
+      <nav class="header-nav" aria-label="Navigation confidentialité">
+        <a class="btn btn--secondary btn--sm" href="./">Retour à l'accueil</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="band band--hero">
+    <div class="container">
+      <div class="legal-article">
+        <div>
+          <span class="eyebrow">DOCUMENTATION LÉGALE · VERSION 1.4.0</span>
+          <h1 class="hero-title">Politique de confidentialité de BizKit</h1>
+          <p class="hero-lead">
+            Cette politique décrit de façon exacte la gestion des données dans l'application mobile BizKit (<code>com.arnauld.bizkit</code>) et sur son site vitrine.
+          </p>
+        </div>
+
+        <section class="legal-section">
+          <h2>1. Identité de l'éditeur et périmètre</h2>
+          <p>
+            L'application mobile <strong>BizKit</strong> (version 1.4.0, identifiant Android <code>com.arnauld.bizkit</code>) est éditée à titre indépendant par <strong>Arnauld Ahongbonon</strong>, basé en République du Bénin.
+          </p>
+          <p>
+            Contact direct pour toute question relative à la protection des données : <a href="mailto:ahongbononarnauld0@gmail.com">ahongbononarnauld0@gmail.com</a>.
+          </p>
+        </section>
+
+        <section class="legal-section">
+          <h2>2. Traitement 100 % local et absence de serveur éditeur</h2>
+          <p>
+            BizKit fonctionne selon une architecture strictement hors ligne. L'application ne nécessite aucune création de compte, ne collecte aucune adresse e-mail, n'embarque aucune régie publicitaire et n'intègre aucun SDK de mesure d'audience ou de télémétrie.
+          </p>
+          <p>
+            Aucune donnée saisie dans vos devis, factures, fiches clients, journaux de trésorerie, notes, tâches, sessions de temps ou coffre n'est transmise vers un serveur appartenant à l'éditeur ou à un prestataire analytique.
+          </p>
+        </section>
+
+        <section class="legal-section">
+          <h2>3. Stockage sur l'appareil, coffre matériel et sauvegardes</h2>
+          <ul class="legal-list">
+            <li>
+              <strong>Base SQLite locale :</strong> vos données commerciales et de productivité (factures, devis, clients CRM, budget, suivi du temps, habitudes, notes) sont enregistrées uniquement dans la base SQLite interne de l'application sur votre appareil.
+            </li>
+            <li>
+              <strong>Coffre matériel isolé :</strong> les identifiants enregistrés dans le module Coffre ne sont jamais écrits dans SQLite ni dans les sauvegardes JSON. Ils sont stockés via le coffre matériel du système (Android Keystore / iOS Keychain), protégés par authentification biométrique ou code PIN système, purgés de la mémoire vive dès le verrouillage ou la mise en arrière-plan, et le presse-papiers est effacé automatiquement après 60 secondes lors d'une copie.
+            </li>
+            <li>
+              <strong>Images locales :</strong> les logos et images importés pour personnaliser vos documents PDF sont validés localement par signature magique binaire (PNG, JPEG, WEBP, GIF) sans exécution SVG.
+            </li>
+            <li>
+              <strong>Sauvegarde Android désactivée :</strong> l'option <code>allowBackup</code> est fixée à <code>false</code> afin d'éviter la copie automatique non chiffrée de vos bases locales vers le cloud système. Les exports JSON et PDF restent déclenchés manuellement par vous.
+            </li>
+          </ul>
+        </section>
+
+        <section class="legal-section">
+          <h2>4. Permissions Android utilisées et permissions bloquées</h2>
+          <p>
+            BizKit n'accède qu'aux permissions strictement nécessaires aux actions que vous déclenchez :
+          </p>
+          <ul class="legal-list">
+            <li>
+              <strong>Biométrie (<code>USE_BIOMETRIC</code>, <code>USE_FINGERPRINT</code>) :</strong> demandée uniquement si vous activez le verrouillage des finances ou lorsque vous ouvrez le Coffre.
+            </li>
+            <li>
+              <strong>Lecture de contacts (<code>READ_CONTACTS</code>) :</strong> utilisée uniquement lorsque vous appuyez sur le bouton d'importation d'un client dans le Mini-CRM afin de pré-remplir son nom et son numéro localement.
+            </li>
+            <li>
+              <strong>Notifications locales et galerie (<code>POST_NOTIFICATIONS</code>, <code>READ_MEDIA_IMAGES</code>) :</strong> pour les rappels de fin de minuteur Focus et l'import manuel d'un logo d'entreprise ou fond depuis vos images locales.
+            </li>
+            <li>
+              <strong>Permissions bloquées dans la configuration Android :</strong> les permissions <code>RECORD_AUDIO</code> et <code>WRITE_CONTACTS</code> sont retirées du manifeste de l'APK v1.4.0 (<code>blockedPermissions</code>), et <code>CAMERA</code> n'est jamais appelée dans le code et est explicitement bloquée (<code>cameraPermission: false</code>) pour la publication Store. BizKit ne filme, n'enregistre ni ne modifie jamais votre carnet d'adresses.
+            </li>
+          </ul>
+        </section>
+
+        <section class="legal-section">
+          <h2>5. Requête réseau optionnelle et actions externes</h2>
+          <p>
+            En fonctionnement normal, l'application n'établit aucune connexion réseau. Une seule requête HTTPS sortante optionnelle existe dans le module <strong>Convertisseur local</strong> lorsque vous cliquez manuellement sur la mise à jour des taux de change : l'application interroge alors <code>https://open.er-api.com/v6/latest/EUR</code> pour récupérer la grille publique des taux (base EUR). Aucune donnée personnelle ni identifiant d'appareil n'y est joint.
+          </p>
+          <p>
+            Lorsque vous choisissez d'ouvrir une discussion WhatsApp depuis le Mini-CRM ou le générateur <code>wa.me</code>, ou de partager un PDF généré localement, votre système ouvre l'application tierce que vous avez sélectionnée sous sa propre politique de confidentialité.
+          </p>
+        </section>
+
+        <section class="legal-section">
+          <h2>6. Conformité : Loi n° 2017-20 (Bénin / APDP) et RGPD</h2>
+          <p>
+            Conformément au Code du numérique en République du Bénin (Loi n° 2017-20, sous le contrôle de l'Autorité de Protection des Données Personnelles — APDP) et au Règlement Général sur la Protection des Données (RGPD), vous disposez de droits d'accès, de rectification, de suppression et de portabilité sur vos données.
+          </p>
+          <p>
+            Comme toutes vos données résident exclusivement sur votre appareil, vous exercez ces droits directement dans l'application à tout moment via l'édition, la suppression d'enregistrements, l'export JSON ou la désinstallation de l'application. Vous pouvez également contacter l'éditeur par e-mail ou saisir l'APDP Bénin (ou votre autorité nationale compétente) en cas de difficulté.
+          </p>
+        </section>
+
+        <section class="legal-section">
+          <h2>7. Mise à jour de cette politique et contact</h2>
+          <p>
+            La présente politique s'applique à la version <strong>1.4.0</strong> de BizKit. En cas d'évolution technique modifiant les permissions ou le traitement des données dans une version ultérieure, cette page et le site vitrine seront mis à jour avant publication.
+          </p>
+          <p>
+            Éditeur : Arnauld Ahongbonon · E-mail : <a href="mailto:ahongbononarnauld0@gmail.com">ahongbononarnauld0@gmail.com</a> · <a href="./">Retour à l'accueil</a>
+          </p>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img
+          class="footer-logo"
+          src="./assets/bizkit-logo-horizontal-color-white.svg"
+          alt="BizKit"
+          width="112"
+          height="39"
+        />
+        <span>Arnauld Ahongbonon · BizKit v1.4.0 (<code>com.arnauld.bizkit</code>) · Bénin</span>
+      </div>
+
+      <nav class="footer-links" aria-label="Liens de pied de page">
+        <a href="./">Accueil</a>
+        <a href="mailto:ahongbononarnauld0@gmail.com">E-mail</a>
+        <a href="https://wa.me/22956279323" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+        <a href="https://www.facebook.com/share/1A8id9kv4g/" target="_blank" rel="noopener noreferrer">Facebook</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta name="theme-color" content="#0F766E" />
+  <meta name="robots" content="index, follow" />
+  <title>BizKit — Boîte à outils pro 100 % hors ligne | Android v1.4</title>
+  <meta name="description" content="14 outils pro 100 % hors ligne sur Android : devis PDF, mini-CRM WhatsApp, budget multi-devises, calcul de marge, focus et coffre chiffré. Aucune publicité." />
+  <link rel="canonical" href="https://arnauld0-star.github.io/bizkit-site/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="fr_FR" />
+  <meta property="og:site_name" content="BizKit" />
+  <meta property="og:title" content="BizKit — Boîte à outils pro 100 % hors ligne | Android v1.4" />
+  <meta property="og:description" content="14 outils pro 100 % hors ligne sur Android : devis PDF, mini-CRM WhatsApp, budget multi-devises, calcul de marge, focus et coffre chiffré. Aucune publicité." />
+  <meta property="og:url" content="https://arnauld0-star.github.io/bizkit-site/" />
+  <meta property="og:image" content="https://arnauld0-star.github.io/bizkit-site/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="BizKit — Boîte à outils pro 100 % hors ligne" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="BizKit — Boîte à outils pro 100 % hors ligne | Android v1.4" />
+  <meta name="twitter:description" content="14 outils pro 100 % hors ligne sur Android : devis PDF, mini-CRM WhatsApp, budget multi-devises, calcul de marge, focus et coffre chiffré. Aucune publicité." />
+  <meta name="twitter:image" content="https://arnauld0-star.github.io/bizkit-site/og-image.png" />
+
+  <link rel="icon" href="./favicon.ico" sizes="48x48" />
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+  <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="./favicon-16.png" />
+  <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+  <link rel="manifest" href="./site.webmanifest" />
+
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Aller au contenu principal</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="#top" aria-label="BizKit — Retour en haut de page">
+        <img
+          class="brand-logo"
+          src="./assets/bizkit-logo-horizontal-color.svg"
+          alt="BizKit"
+          width="148"
+          height="51"
+        />
+      </a>
+
+      <nav class="header-nav" aria-label="Navigation principale">
+        <div class="header-links">
+          <a href="#modules">Les outils</a>
+          <a href="#securite">Confidentialité</a>
+          <a href="#soutenir">Soutenir</a>
+        </div>
+        <a class="btn btn--primary btn--sm" href="#telechargement">Obtenir l'APK</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section id="top" class="band band--hero">
+      <div class="container grid-12">
+        <div class="col-7">
+          <div class="hero-badges">
+            <span class="tag tag--emerald">100 % Hors Ligne · Zéro Publicité</span>
+            <span class="tag tag--amber">Bientôt sur Google Play</span>
+          </div>
+
+          <h1 class="hero-title">
+            Facturez, relancez et suivez votre caisse, même sans connexion.
+          </h1>
+
+          <p class="hero-lead">
+            14 outils Android gratuits, sans pub ni cloud : devis PDF, relances WhatsApp, caisse en FCFA ou devises, suivi du temps et coffre chiffré, enregistrés localement sur votre téléphone.
+          </p>
+
+          <div id="telechargement" class="hero-actions">
+            <a
+              class="btn btn--primary"
+              href="https://github.com/arnauld0-star/bizkit-site/releases/download/v1.4.0/bizkit-1.4.0-preview.apk"
+              download="bizkit-1.4.0-preview.apk"
+              rel="noopener noreferrer"
+            >
+              Télécharger l'APK (v1.4.0)
+            </a>
+            <a class="btn btn--secondary" href="#modules">
+              Voir les 14 outils
+            </a>
+          </div>
+
+          <div class="apk-meta" aria-label="Informations techniques et empreinte de vérification APK">
+            <div class="apk-meta__specs">
+              <span>APK universel 105,32 Mo multi-architectures</span>
+              <span>Paquet : <code>com.arnauld.bizkit</code></span>
+              <span>Version 1.4.0</span>
+            </div>
+
+            <div class="apk-meta__hash-row">
+              <div class="apk-meta__hash-block">
+                <span class="apk-meta__hash-label">SHA-256 officiel de l'APK</span>
+                <code class="sha256-code" id="apk-sha256">80FD8EEF6E7A8A18A013C25290BB9A7FE75C31378FCA391DDA48D2687D314B35</code>
+              </div>
+              <button type="button" class="btn btn--secondary btn--sm" id="copy-sha-btn">
+                Copier SHA-256
+              </button>
+            </div>
+            <div class="status-line" id="sha-feedback" role="status" aria-live="polite"></div>
+          </div>
+        </div>
+
+        <aside class="col-5 phone-stage" aria-label="Démonstrateur interactif de BizKit">
+          <div class="phone-frame" id="phone-frame">
+            <div class="phone-topbar">
+              <div class="phone-brand">
+                <img
+                  src="./assets/bizkit-symbol-small.svg"
+                  alt=""
+                  width="24"
+                  height="24"
+                  aria-hidden="true"
+                />
+                <span>BizKit</span>
+                <span class="phone-brand__ver">v1.4.0</span>
+              </div>
+              <button
+                type="button"
+                class="phone-theme-btn"
+                id="phone-theme-toggle"
+                aria-pressed="false"
+              >
+                Sombre
+              </button>
+            </div>
+
+            <div class="phone-tablist" role="tablist" aria-label="Écrans du simulateur BizKit">
+              <button
+                type="button"
+                class="phone-tab"
+                role="tab"
+                id="tab-home"
+                aria-controls="panel-home"
+                aria-selected="true"
+                tabindex="0"
+              >
+                Accueil
+              </button>
+              <button
+                type="button"
+                class="phone-tab"
+                role="tab"
+                id="tab-quote"
+                aria-controls="panel-quote"
+                aria-selected="false"
+                tabindex="-1"
+              >
+                Devis PDF
+              </button>
+              <button
+                type="button"
+                class="phone-tab"
+                role="tab"
+                id="tab-margin"
+                aria-controls="panel-margin"
+                aria-selected="false"
+                tabindex="-1"
+              >
+                Prix &amp; Marge
+              </button>
+              <button
+                type="button"
+                class="phone-tab"
+                role="tab"
+                id="tab-vault"
+                aria-controls="panel-vault"
+                aria-selected="false"
+                tabindex="-1"
+              >
+                Coffre
+              </button>
+            </div>
+
+            <div class="phone-screen">
+              <!-- Panel 1: Accueil -->
+              <section
+                class="phone-panel"
+                role="tabpanel"
+                id="panel-home"
+                aria-labelledby="tab-home"
+              >
+                <div class="phone-panel-head">
+                  <h2 class="phone-panel-title">Bonjour, Atelier Dossou</h2>
+                  <span class="phone-badge">Hors ligne</span>
+                </div>
+
+                <div class="phone-summary-row">
+                  <div class="phone-kpi">
+                    <div class="phone-kpi__val">+485 000 F</div>
+                    <div class="phone-kpi__label">Solde · 3 tâches actives</div>
+                  </div>
+                  <div class="phone-kpi">
+                    <div class="phone-kpi__val">+620k / -135k</div>
+                    <div class="phone-kpi__label">Entrées / Sorties mois</div>
+                  </div>
+                </div>
+
+                <div class="phone-shortcuts">
+                  <button type="button" class="phone-shortcut-btn" data-open-tab="quote">
+                    <span>
+                      <span class="phone-shortcut-title">Devis &amp; Factures PDF</span>
+                      <span class="phone-shortcut-sub">Simuler remise 5 % et export PDF</span>
+                    </span>
+                    <span class="phone-shortcut-arrow" aria-hidden="true">-&gt;</span>
+                  </button>
+
+                  <button type="button" class="phone-shortcut-btn" data-open-tab="margin">
+                    <span>
+                      <span class="phone-shortcut-title">Calculateur Prix &amp; Marge</span>
+                      <span class="phone-shortcut-sub">Tester coût, marge et alerte perte</span>
+                    </span>
+                    <span class="phone-shortcut-arrow" aria-hidden="true">-&gt;</span>
+                  </button>
+
+                  <button type="button" class="phone-shortcut-btn" data-open-tab="vault">
+                    <span>
+                      <span class="phone-shortcut-title">Coffre &amp; Mots de passe</span>
+                      <span class="phone-shortcut-sub">Générateur crypto sans biais modulo</span>
+                    </span>
+                    <span class="phone-shortcut-arrow" aria-hidden="true">-&gt;</span>
+                  </button>
+                </div>
+
+                <div class="phone-card">
+                  <span class="phone-shortcut-sub">
+                    Mode clean-flat disponible : basculez le thème du téléphone via le bouton en haut à droite.
+                  </span>
+                </div>
+              </section>
+
+              <!-- Panel 2: Devis PDF -->
+              <section
+                class="phone-panel"
+                role="tabpanel"
+                id="panel-quote"
+                aria-labelledby="tab-quote"
+                hidden
+              >
+                <div class="phone-panel-head">
+                  <h2 class="phone-panel-title">Facture #2026-014</h2>
+                  <span class="phone-badge">Client : Akpakpa</span>
+                </div>
+
+                <div class="phone-card quote-lines">
+                  <div class="quote-line">
+                    <span>Prestation atelier &amp; pose</span>
+                    <span class="mono">125 000 FCFA</span>
+                  </div>
+                  <div class="quote-line">
+                    <span>Fournitures &amp; supports</span>
+                    <span class="mono">30 000 FCFA</span>
+                  </div>
+                  <div class="quote-line">
+                    <span>Sous-total HT</span>
+                    <span class="mono" id="quote-subtotal">155 000 FCFA</span>
+                  </div>
+                  <div class="quote-line">
+                    <span>Remise commerciale</span>
+                    <span class="mono" id="quote-discount">0 FCFA</span>
+                  </div>
+                  <div class="quote-line quote-line--total">
+                    <span>Total net à payer</span>
+                    <span class="mono" id="quote-total">155 000 FCFA</span>
+                  </div>
+                </div>
+
+                <label class="quote-check-row" for="quote-discount-toggle">
+                  <input
+                    type="checkbox"
+                    id="quote-discount-toggle"
+                    class="quote-check-input"
+                  />
+                  <span>Appliquer Remise 5 %</span>
+                </label>
+
+                <button type="button" class="phone-action-btn" id="quote-export-btn">
+                  Simuler export PDF
+                </button>
+
+                <div class="phone-feedback" id="quote-export-status" role="status" aria-live="polite"></div>
+              </section>
+
+              <!-- Panel 3: Prix & Marge -->
+              <section
+                class="phone-panel"
+                role="tabpanel"
+                id="panel-margin"
+                aria-labelledby="tab-margin"
+                hidden
+              >
+                <div class="phone-panel-head">
+                  <h2 class="phone-panel-title">Prix &amp; Marge</h2>
+                  <span class="phone-badge">FCFA</span>
+                </div>
+
+                <div class="phone-form-grid">
+                  <div class="phone-field">
+                    <label class="phone-field__label" for="margin-cost">Coût d'achat</label>
+                    <input
+                      type="number"
+                      id="margin-cost"
+                      class="phone-input"
+                      min="0"
+                      step="500"
+                      value="10000"
+                    />
+                  </div>
+                  <div class="phone-field">
+                    <label class="phone-field__label" for="margin-fees">Frais annexes</label>
+                    <input
+                      type="number"
+                      id="margin-fees"
+                      class="phone-input"
+                      min="0"
+                      step="500"
+                      value="1500"
+                    />
+                  </div>
+                  <div class="phone-field">
+                    <label class="phone-field__label" for="margin-pct">Marge cible (%)</label>
+                    <input
+                      type="number"
+                      id="margin-pct"
+                      class="phone-input"
+                      min="0"
+                      max="500"
+                      step="1"
+                      value="30"
+                    />
+                  </div>
+                  <div class="phone-field">
+                    <label class="phone-field__label" for="margin-discount">Remise (%)</label>
+                    <input
+                      type="number"
+                      id="margin-discount"
+                      class="phone-input"
+                      min="0"
+                      max="100"
+                      step="1"
+                      value="0"
+                    />
+                  </div>
+                </div>
+
+                <div class="phone-summary-row">
+                  <div class="phone-kpi">
+                    <div class="phone-kpi__val" id="margin-selling-price">14 950 FCFA</div>
+                    <div class="phone-kpi__label">Prix de vente HT</div>
+                  </div>
+                  <div class="phone-kpi">
+                    <div class="phone-kpi__val" id="margin-net-profit">3 450 FCFA</div>
+                    <div class="phone-kpi__label">Bénéfice net (<span id="margin-actual-pct">30 %</span>)</div>
+                  </div>
+                </div>
+
+                <div class="phone-alert-loss" id="margin-loss-alert" role="alert" hidden>
+                  Vente à perte : la remise ramène le prix sous votre coût de revient.
+                </div>
+              </section>
+
+              <!-- Panel 4: Coffre -->
+              <section
+                class="phone-panel"
+                role="tabpanel"
+                id="panel-vault"
+                aria-labelledby="tab-vault"
+                hidden
+              >
+                <div class="phone-panel-head">
+                  <h2 class="phone-panel-title">Générateur du Coffre</h2>
+                  <span class="phone-badge" id="vault-entropy">103 bits</span>
+                </div>
+
+                <div>
+                  <span class="phone-field__label">Longueur du mot de passe</span>
+                  <div class="vault-lengths mt-sm" role="group" aria-label="Longueur du mot de passe">
+                    <button type="button" class="vault-length-btn" data-vault-length="16" aria-pressed="true">16 car.</button>
+                    <button type="button" class="vault-length-btn" data-vault-length="24" aria-pressed="false">24 car.</button>
+                    <button type="button" class="vault-length-btn" data-vault-length="32" aria-pressed="false">32 car.</button>
+                  </div>
+                </div>
+
+                <div class="vault-output" id="vault-password-output" aria-live="polite"></div>
+
+                <div class="phone-btn-row">
+                  <button type="button" class="phone-action-btn" id="vault-generate-btn">
+                    Générer
+                  </button>
+                  <button
+                    type="button"
+                    class="phone-action-btn phone-action-btn--ghost"
+                    id="vault-visibility-btn"
+                    aria-pressed="false"
+                  >
+                    Afficher
+                  </button>
+                </div>
+
+                <div class="phone-card">
+                  <span class="phone-shortcut-sub">
+                    Entropie générée localement via Web Crypto sans biais modulo. Dans l'app Android, les entrées sont isolées dans Android Keystore.
+                  </span>
+                </div>
+              </section>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="modules" class="band">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">01 / INDEX D'ATELIER</span>
+            <h2>Les 14 outils intégrés sans réseau</h2>
+            <p class="section-intro">
+              Chaque module est disponible dès l'installation de l'APK, sans compte utilisateur ni abonnement mensuel. Filtrez par usage pour parcourir l'inventaire complet.
+            </p>
+          </div>
+          <div class="status-line" id="modules-filter-status" role="status" aria-live="polite">
+            14 outils affichés
+          </div>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Filtrer les outils par catégorie">
+          <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">Tous (14)</button>
+          <button type="button" class="filter-btn" data-filter="business" aria-pressed="false">Business (4)</button>
+          <button type="button" class="filter-btn" data-filter="productivity" aria-pressed="false">Productivité (4)</button>
+          <button type="button" class="filter-btn" data-filter="tools" aria-pressed="false">Outils (6)</button>
+        </div>
+
+        <ol class="workshop-index" id="workshop-index">
+          <li class="workshop-row" data-category="business">
+            <span class="workshop-row__num">01</span>
+            <span class="workshop-row__cat workshop-row__cat--business">Business</span>
+            <h3 class="workshop-row__title">Factures &amp; Devis PDF</h3>
+            <p class="workshop-row__desc">Éditer devis et factures avec logo local, IFU, RCCM, remise, TVA, conversion en 1 tap et partage PDF sur WhatsApp.</p>
+            <span class="workshop-row__spec">PDF local · XOF / EUR / USD</span>
+          </li>
+
+          <li class="workshop-row" data-category="business">
+            <span class="workshop-row__num">02</span>
+            <span class="workshop-row__cat workshop-row__cat--business">Business</span>
+            <h3 class="workshop-row__title">Budget &amp; Trésorerie</h3>
+            <p class="workshop-row__desc">Suivre entrées et sorties par catégorie, consolider les comptes multi-devises et exporter le journal vers Excel (CSV).</p>
+            <span class="workshop-row__spec">SQLite · Export CSV</span>
+          </li>
+
+          <li class="workshop-row" data-category="business">
+            <span class="workshop-row__num">03</span>
+            <span class="workshop-row__cat workshop-row__cat--business">Business</span>
+            <h3 class="workshop-row__title">Calculateur Prix &amp; Marges</h3>
+            <p class="workshop-row__desc">Calculer le prix de vente HT/TTC, mesurer l'effet des remises client, vérifier la marge réelle et le point mort.</p>
+            <span class="workshop-row__spec">Alerte perte · Seuil unités</span>
+          </li>
+
+          <li class="workshop-row" data-category="business">
+            <span class="workshop-row__num">04</span>
+            <span class="workshop-row__cat workshop-row__cat--business">Business</span>
+            <h3 class="workshop-row__title">Mini-CRM Clients &amp; Relances</h3>
+            <p class="workshop-row__desc">Gérer les fiches clients locales, suivre le solde impayé lié aux factures et lancer une relance WhatsApp pré-remplie.</p>
+            <span class="workshop-row__spec">Import contact · wa.me</span>
+          </li>
+
+          <li class="workshop-row" data-category="productivity">
+            <span class="workshop-row__num">05</span>
+            <span class="workshop-row__cat workshop-row__cat--productivity">Productivité</span>
+            <h3 class="workshop-row__title">Notes, Tâches &amp; Habitudes</h3>
+            <p class="workshop-row__desc">Centraliser les tâches priorisées, notes épinglables avec recherche instantanée et suivi d'habitudes sur 7 jours.</p>
+            <span class="workshop-row__spec">SQLite local · 7 jours</span>
+          </li>
+
+          <li class="workshop-row" data-category="productivity">
+            <span class="workshop-row__num">06</span>
+            <span class="workshop-row__cat workshop-row__cat--productivity">Productivité</span>
+            <h3 class="workshop-row__title">Focus Pomodoro + Boîte Parking</h3>
+            <p class="workshop-row__desc">Minuteur 25/5/15 min avec notifications locales et tiroir d'idées pour noter les distractions sans couper sa session.</p>
+            <span class="workshop-row__spec">Notif locale · Parking</span>
+          </li>
+
+          <li class="workshop-row" data-category="productivity">
+            <span class="workshop-row__num">07</span>
+            <span class="workshop-row__cat workshop-row__cat--productivity">Productivité</span>
+            <h3 class="workshop-row__title">Time Tracker facturable</h3>
+            <p class="workshop-row__desc">Chronométrer les interventions par client et projet avec taux horaire, puis convertir les heures en facture brouillon.</p>
+            <span class="workshop-row__spec">Lien direct Factures</span>
+          </li>
+
+          <li class="workshop-row" data-category="productivity">
+            <span class="workshop-row__num">08</span>
+            <span class="workshop-row__cat workshop-row__cat--productivity">Productivité</span>
+            <h3 class="workshop-row__title">Briseur de Procrastination (2 min)</h3>
+            <p class="workshop-row__desc">Lancer un compte à rebours guidé de 120 secondes avec micro-consignes modifiables pour débloquer le démarrage d'une tâche.</p>
+            <span class="workshop-row__spec">Chrono 120 s · Guidé</span>
+          </li>
+
+          <li class="workshop-row" data-category="tools">
+            <span class="workshop-row__num">09</span>
+            <span class="workshop-row__cat">Outils</span>
+            <h3 class="workshop-row__title">QR Code &amp; Lien WhatsApp</h3>
+            <p class="workshop-row__desc">Générer des QR Codes PNG hors ligne (URL, Wi-Fi, message WhatsApp) et ouvrir une discussion sans enregistrer le numéro.</p>
+            <span class="workshop-row__spec">Export PNG · Hors ligne</span>
+          </li>
+
+          <li class="workshop-row" data-category="tools">
+            <span class="workshop-row__num">10</span>
+            <span class="workshop-row__cat">Outils</span>
+            <h3 class="workshop-row__title">Coffre &amp; Mots de passe</h3>
+            <p class="workshop-row__desc">Générateur cryptographique et coffre isolé dans Android Keystore avec verrouillage biométrique et effacement presse-papiers 60 s.</p>
+            <span class="workshop-row__spec">Keystore · Biométrie</span>
+          </li>
+
+          <li class="workshop-row" data-category="tools">
+            <span class="workshop-row__num">11</span>
+            <span class="workshop-row__cat">Outils</span>
+            <h3 class="workshop-row__title">Convertisseur local</h3>
+            <p class="workshop-row__desc">Convertir 7 devises (XOF, EUR, USD, NGN, GHS, GBP, CAD), unités physiques et fuseaux horaires hors ligne avec taux ajustables.</p>
+            <span class="workshop-row__spec">7 devises · Unités</span>
+          </li>
+
+          <li class="workshop-row" data-category="tools">
+            <span class="workshop-row__num">12</span>
+            <span class="workshop-row__cat">Outils</span>
+            <h3 class="workshop-row__title">Palette &amp; Contraste WCAG</h3>
+            <p class="workshop-row__desc">Composer des harmonies de marque et vérifier les ratios de contraste texte/fond selon WCAG 2.2 AA et AAA.</p>
+            <span class="workshop-row__spec">WCAG 2.2 AA / AAA</span>
+          </li>
+
+          <li class="workshop-row" data-category="tools">
+            <span class="workshop-row__num">13</span>
+            <span class="workshop-row__cat">Outils</span>
+            <h3 class="workshop-row__title">Nettoyeur de texte &amp; Compteur</h3>
+            <p class="workshop-row__desc">Supprimer les sauts de ligne parasites issus des PDF, transformer la casse et comparer mots et caractères avant/après.</p>
+            <span class="workshop-row__spec">Nettoyage · Compteurs</span>
+          </li>
+
+          <li class="workshop-row" data-category="tools">
+            <span class="workshop-row__num">14</span>
+            <span class="workshop-row__cat">Outils</span>
+            <h3 class="workshop-row__title">Pack Fun &amp; Décision</h3>
+            <p class="workshop-row__desc">Trancher rapidement avec une roue de décision vectorielle et piocher des accroches commerciales prêtes à copier.</p>
+            <span class="workshop-row__spec">Roue SVG · Accroches</span>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="comparatif" class="band band--dark">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">02 / ARCHITECTURE DE CONFIANCE</span>
+            <h2>Ce que BizKit fait et ce qu'il refuse</h2>
+            <p class="section-intro">
+              Des choix techniques vérifiables dans le manifeste Android et le code source de l'application.
+            </p>
+          </div>
+        </div>
+
+        <div class="grid-12">
+          <article class="col-6 trust-panel trust-panel--do">
+            <h3 class="trust-panel__title">Ce que BizKit fait</h3>
+            <ul class="trust-list">
+              <li>Stocke factures, clients, budget, tâches et notes dans une base SQLite locale sur votre téléphone.</li>
+              <li>Isole les mots de passe du coffre dans Android Keystore avec déverrouillage biométrique et purge mémoire en arrière-plan.</li>
+              <li>Valide chaque logo ou image importée par signature magique binaire (PNG, JPEG, WEBP, GIF) sans interpréteur SVG.</li>
+              <li>Permet une sauvegarde et une restauration manuelles par fichier JSON sous votre contrôle direct.</li>
+              <li>Limite ses permissions Android à la biométrie et à la lecture de contact sur clic explicite dans le Mini-CRM.</li>
+            </ul>
+          </article>
+
+          <article class="col-6 trust-panel trust-panel--refuse">
+            <h3 class="trust-panel__title">Ce que BizKit refuse</h3>
+            <ul class="trust-list">
+              <li>Aucun compte utilisateur, aucune adresse e-mail demandée et aucune synchronisation cloud forcée.</li>
+              <li>Aucune régie publicitaire, aucun traceur comportemental ni télémétrie analytique embarquée.</li>
+              <li>Aucune requête réseau en arrière-plan : seule l'actualisation manuelle des taux sollicite <code>open.er-api.com</code>.</li>
+              <li>Aucune exportation des mots de passe du coffre dans les sauvegardes JSON ou dans SQLite.</li>
+              <li>Aucun accès caméra dans le code, aucune permission microphone, écriture de contacts ni sauvegarde Android non chiffrée.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="securite" class="band">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">03 / SOUVERAINETÉ &amp; SOUTIEN</span>
+            <h2>Confidentialité locale et soutien libre</h2>
+          </div>
+        </div>
+
+        <div class="grid-12">
+          <article class="col-7 surface-card">
+            <h3>Vos données restent sur votre appareil</h3>
+            <p class="text-muted">
+              BizKit a été conçu pour fonctionner dans les zones où la connexion mobile est coûteuse ou instable. Vos documents commerciaux, vos relevés de trésorerie et vos identifiants ne transitent par aucun serveur de l'éditeur.
+            </p>
+            <ul class="privacy-points">
+              <li>Base locale SQLite + coffre matériel Android Keystore / iOS Keychain.</li>
+              <li>Permissions bloquées dans le build v1.4.0 : <code>RECORD_AUDIO</code>, <code>WRITE_CONTACTS</code> (et <code>CAMERA</code> ajoutée pour la release Play Store).</li>
+              <li>Conformité déclarée à la Loi n° 2017-20 (Bénin / APDP) et aux principes du RGPD.</li>
+            </ul>
+            <div>
+              <a class="btn btn--secondary btn--sm" href="./privacy.html">
+                Lire la politique de confidentialité complète
+              </a>
+            </div>
+          </article>
+
+          <article class="col-5 surface-card surface-card--support" id="soutenir">
+            <div>
+              <span class="tag tag--amber">Don volontaire · Sans contrepartie numérique</span>
+              <h3 class="mt-sm">Soutenir le développement</h3>
+            </div>
+            <p class="text-muted">
+              BizKit est entièrement gratuit et toutes ses fonctionnalités sont débloquées dès l'installation. Si l'outil vous sert au quotidien, vous pouvez soutenir le projet via MTN MoMo.
+            </p>
+            <div class="momo-panel">
+              <div>
+                <div class="momo-label">MTN MoMo Bénin</div>
+                <div class="momo-number" id="momo-number">+229 56 27 93 23</div>
+              </div>
+              <button type="button" class="btn btn--primary btn--sm" id="copy-momo-btn">
+                Copier le numéro
+              </button>
+            </div>
+            <div class="status-line" id="copy-feedback" role="status" aria-live="polite"></div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img
+          class="footer-logo"
+          src="./assets/bizkit-logo-horizontal-color-white.svg"
+          alt="BizKit"
+          width="112"
+          height="39"
+        />
+        <span>Arnauld Ahongbonon · BizKit v1.4.0 (<code>com.arnauld.bizkit</code>) · Bénin</span>
+      </div>
+
+      <nav class="footer-links" aria-label="Liens de pied de page">
+        <a href="./privacy.html">Confidentialité</a>
+        <a href="mailto:ahongbononarnauld0@gmail.com">E-mail</a>
+        <a href="https://wa.me/22956279323" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+        <a href="https://www.facebook.com/share/1A8id9kv4g/" target="_blank" rel="noopener noreferrer">Facebook</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>

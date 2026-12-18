@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://arnauld0-star.github.io/bizkit-site/sitemap.xml
