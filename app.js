@@ -375,8 +375,11 @@
           selectedCategory === 'all' ||
           row.getAttribute('data-category') === selectedCategory;
         row.hidden = !matches;
+        row.classList.remove('is-filtered-in');
         if (matches) {
           visibleCount += 1;
+          void row.offsetWidth;
+          row.classList.add('is-filtered-in');
         }
       });
 
@@ -399,7 +402,52 @@
     });
   }
 
+  function initScrollMotion() {
+    function syncHeaderScrollState() {
+      var isScrolled = window.scrollY > 12;
+      document.body.classList.toggle('is-scrolled', isScrolled);
+    }
+
+    syncHeaderScrollState();
+    window.addEventListener('scroll', syncHeaderScrollState, { passive: true });
+
+    var revealTargets = Array.prototype.slice.call(
+      document.querySelectorAll('[data-reveal]')
+    );
+    if (revealTargets.length === 0) return;
+
+    var prefersReduced =
+      typeof window.matchMedia === 'function' &&
+      window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    if (prefersReduced || typeof IntersectionObserver !== 'function') {
+      revealTargets.forEach(function (el) {
+        el.classList.add('is-visible');
+      });
+      return;
+    }
+
+    document.documentElement.classList.add('has-motion');
+
+    var observer = new IntersectionObserver(
+      function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.08, rootMargin: '0px 0px -36px 0px' }
+    );
+
+    revealTargets.forEach(function (el) {
+      observer.observe(el);
+    });
+  }
+
   function bootstrap() {
+    initScrollMotion();
     initCopyControls();
     initPhoneThemeToggle();
     initPhoneTabs();

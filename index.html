@@ -64,15 +64,19 @@
 
   <main id="main-content">
     <section id="top" class="band band--hero">
-      <div class="container grid-12">
-        <div class="col-7">
+      <div class="hero-ambient" aria-hidden="true">
+        <span class="hero-orb hero-orb--emerald"></span>
+        <span class="hero-orb hero-orb--amber"></span>
+      </div>
+      <div class="container grid-12 hero-grid">
+        <div class="col-7 hero-copy">
           <div class="hero-badges">
-            <span class="tag tag--emerald">100 % Hors Ligne · Zéro Publicité</span>
+            <span class="tag tag--emerald">v1.4.0 · Android Hors-ligne · Gratuit</span>
             <span class="tag tag--amber">Bientôt sur Google Play</span>
           </div>
 
           <h1 class="hero-title">
-            Facturez, relancez et suivez votre caisse, même sans connexion.
+            Votre boîte à outils entrepreneur, partout sans connexion.
           </h1>
 
           <p class="hero-lead">
@@ -86,16 +90,19 @@
               download="bizkit-1.4.0-preview.apk"
               rel="noopener noreferrer"
             >
-              Télécharger l'APK (v1.4.0)
+              <svg class="btn-icon" viewBox="0 0 20 20" width="18" height="18" fill="none" aria-hidden="true">
+                <path d="M10 3.5v9m0 0-3.5-3.5M10 12.5l3.5-3.5M4 15.5h12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+              <span>Télécharger l'APK · 105 Mo</span>
             </a>
             <a class="btn btn--secondary" href="#modules">
-              Voir les 14 outils
+              Explorer les 14 outils
             </a>
           </div>
 
           <div class="apk-meta" aria-label="Informations techniques et empreinte de vérification APK">
             <div class="apk-meta__specs">
-              <span>APK universel 105,32 Mo multi-architectures</span>
+              <span>APK universel 105,32 Mo</span>
               <span>Paquet : <code>com.arnauld.bizkit</code></span>
               <span>Version 1.4.0</span>
             </div>
@@ -114,6 +121,14 @@
         </div>
 
         <aside class="col-5 phone-stage" aria-label="Démonstrateur interactif de BizKit">
+          <div class="stage-float stage-float--top" aria-hidden="true">
+            <span class="stage-float__dot stage-float__dot--emerald"></span>
+            <span>Données 100 % locales</span>
+          </div>
+          <div class="stage-float stage-float--bottom" aria-hidden="true">
+            <span class="stage-float__dot stage-float__dot--amber"></span>
+            <span>Devis PDF instantané</span>
+          </div>
           <div class="phone-frame" id="phone-frame">
             <div class="phone-topbar">
               <div class="phone-brand">
@@ -421,145 +436,202 @@
       </div>
     </section>
 
-    <section id="modules" class="band">
+    <section id="modules" class="band band--modules" data-reveal>
       <div class="container">
-        <div class="section-header">
+        <div class="section-header section-header--split">
           <div>
-            <span class="eyebrow">01 / INDEX D'ATELIER</span>
-            <h2>Les 14 outils intégrés sans réseau</h2>
+            <span class="eyebrow">01 / BOÎTE À OUTILS COMPLÈTE</span>
+            <h2>14 outils essentiels, prêts sans réseau</h2>
             <p class="section-intro">
-              Chaque module est disponible dès l'installation de l'APK, sans compte utilisateur ni abonnement mensuel. Filtrez par usage pour parcourir l'inventaire complet.
+              Chaque module est inclus dès l'installation de l'APK, sans compte ni abonnement. Filtrez par domaine pour parcourir tout l'atelier.
             </p>
           </div>
-          <div class="status-line" id="modules-filter-status" role="status" aria-live="polite">
-            14 outils affichés
+          <div class="modules-controls">
+            <div class="filter-bar" role="group" aria-label="Filtrer les outils par catégorie">
+              <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">Tous (14)</button>
+              <button type="button" class="filter-btn" data-filter="business" aria-pressed="false">Business (4)</button>
+              <button type="button" class="filter-btn" data-filter="productivity" aria-pressed="false">Productivité (4)</button>
+              <button type="button" class="filter-btn" data-filter="tools" aria-pressed="false">Outils (6)</button>
+            </div>
+            <div class="status-pill" id="modules-filter-status" role="status" aria-live="polite">
+              14 outils affichés
+            </div>
           </div>
-        </div>
-
-        <div class="filter-bar" role="group" aria-label="Filtrer les outils par catégorie">
-          <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">Tous (14)</button>
-          <button type="button" class="filter-btn" data-filter="business" aria-pressed="false">Business (4)</button>
-          <button type="button" class="filter-btn" data-filter="productivity" aria-pressed="false">Productivité (4)</button>
-          <button type="button" class="filter-btn" data-filter="tools" aria-pressed="false">Outils (6)</button>
         </div>
 
         <ol class="workshop-index" id="workshop-index">
           <li class="workshop-row" data-category="business">
-            <span class="workshop-row__num">01</span>
-            <span class="workshop-row__cat workshop-row__cat--business">Business</span>
+            <div class="workshop-row__head">
+              <span class="workshop-row__cat workshop-row__cat--business">Business</span>
+              <span class="workshop-row__num">01</span>
+            </div>
             <h3 class="workshop-row__title">Factures &amp; Devis PDF</h3>
             <p class="workshop-row__desc">Éditer devis et factures avec logo local, IFU, RCCM, remise, TVA, conversion en 1 tap et partage PDF sur WhatsApp.</p>
-            <span class="workshop-row__spec">PDF local · XOF / EUR / USD</span>
+            <div class="workshop-row__foot">
+              <span class="workshop-row__spec">PDF local · XOF / EUR / USD</span>
+            </div>
           </li>
 
           <li class="workshop-row" data-category="business">
-            <span class="workshop-row__num">02</span>
-            <span class="workshop-row__cat workshop-row__cat--business">Business</span>
+            <div class="workshop-row__head">
+              <span class="workshop-row__cat workshop-row__cat--business">Business</span>
+              <span class="workshop-row__num">02</span>
+            </div>
             <h3 class="workshop-row__title">Budget &amp; Trésorerie</h3>
             <p class="workshop-row__desc">Suivre entrées et sorties par catégorie, consolider les comptes multi-devises et exporter le journal vers Excel (CSV).</p>
-            <span class="workshop-row__spec">SQLite · Export CSV</span>
+            <div class="workshop-row__foot">
+              <span class="workshop-row__spec">SQLite · Export CSV</span>
+            </div>
           </li>
 
           <li class="workshop-row" data-category="business">
-            <span class="workshop-row__num">03</span>
-            <span class="workshop-row__cat workshop-row__cat--business">Business</span>
+            <div class="workshop-row__head">
+              <span class="workshop-row__cat workshop-row__cat--business">Business</span>
+              <span class="workshop-row__num">03</span>
+            </div>
             <h3 class="workshop-row__title">Calculateur Prix &amp; Marges</h3>
             <p class="workshop-row__desc">Calculer le prix de vente HT/TTC, mesurer l'effet des remises client, vérifier la marge réelle et le point mort.</p>
-            <span class="workshop-row__spec">Alerte perte · Seuil unités</span>
+            <div class="workshop-row__foot">
+              <span class="workshop-row__spec">Alerte perte · Seuil unités</span>
+            </div>
           </li>
 
           <li class="workshop-row" data-category="business">
-            <span class="workshop-row__num">04</span>
-            <span class="workshop-row__cat workshop-row__cat--business">Business</span>
+            <div class="workshop-row__head">
+              <span class="workshop-row__cat workshop-row__cat--business">Business</span>
+              <span class="workshop-row__num">04</span>
+            </div>
             <h3 class="workshop-row__title">Mini-CRM Clients &amp; Relances</h3>
             <p class="workshop-row__desc">Gérer les fiches clients locales, suivre le solde impayé lié aux factures et lancer une relance WhatsApp pré-remplie.</p>
-            <span class="workshop-row__spec">Import contact · wa.me</span>
+            <div class="workshop-row__foot">
+              <span class="workshop-row__spec">Import contact · wa.me</span>
+            </div>
           </li>
 
           <li class="workshop-row" data-category="productivity">
-            <span class="workshop-row__num">05</span>
-            <span class="workshop-row__cat workshop-row__cat--productivity">Productivité</span>
+            <div class="workshop-row__head">
+              <span class="workshop-row__cat workshop-row__cat--productivity">Productivité</span>
+              <span class="workshop-row__num">05</span>
+            </div>
             <h3 class="workshop-row__title">Notes, Tâches &amp; Habitudes</h3>
             <p class="workshop-row__desc">Centraliser les tâches priorisées, notes épinglables avec recherche instantanée et suivi d'habitudes sur 7 jours.</p>
-            <span class="workshop-row__spec">SQLite local · 7 jours</span>
+            <div class="workshop-row__foot">
+              <span class="workshop-row__spec">SQLite local · 7 jours</span>
+            </div>
           </li>
 
           <li class="workshop-row" data-category="productivity">
-            <span class="workshop-row__num">06</span>
-            <span class="workshop-row__cat workshop-row__cat--productivity">Productivité</span>
+            <div class="workshop-row__head">
+              <span class="workshop-row__cat workshop-row__cat--productivity">Productivité</span>
+              <span class="workshop-row__num">06</span>
+            </div>
             <h3 class="workshop-row__title">Focus Pomodoro + Boîte Parking</h3>
             <p class="workshop-row__desc">Minuteur 25/5/15 min avec notifications locales et tiroir d'idées pour noter les distractions sans couper sa session.</p>
-            <span class="workshop-row__spec">Notif locale · Parking</span>
+            <div class="workshop-row__foot">
+              <span class="workshop-row__spec">Notif locale · Parking</span>
+            </div>
           </li>
 
           <li class="workshop-row" data-category="productivity">
-            <span class="workshop-row__num">07</span>
-            <span class="workshop-row__cat workshop-row__cat--productivity">Productivité</span>
+            <div class="workshop-row__head">
+              <span class="workshop-row__cat workshop-row__cat--productivity">Productivité</span>
+              <span class="workshop-row__num">07</span>
+            </div>
             <h3 class="workshop-row__title">Time Tracker facturable</h3>
             <p class="workshop-row__desc">Chronométrer les interventions par client et projet avec taux horaire, puis convertir les heures en facture brouillon.</p>
-            <span class="workshop-row__spec">Lien direct Factures</span>
+            <div class="workshop-row__foot">
+              <span class="workshop-row__spec">Lien direct Factures</span>
+            </div>
           </li>
 
           <li class="workshop-row" data-category="productivity">
-            <span class="workshop-row__num">08</span>
-            <span class="workshop-row__cat workshop-row__cat--productivity">Productivité</span>
+            <div class="workshop-row__head">
+              <span class="workshop-row__cat workshop-row__cat--productivity">Productivité</span>
+              <span class="workshop-row__num">08</span>
+            </div>
             <h3 class="workshop-row__title">Briseur de Procrastination (2 min)</h3>
             <p class="workshop-row__desc">Lancer un compte à rebours guidé de 120 secondes avec micro-consignes modifiables pour débloquer le démarrage d'une tâche.</p>
-            <span class="workshop-row__spec">Chrono 120 s · Guidé</span>
+            <div class="workshop-row__foot">
+              <span class="workshop-row__spec">Chrono 120 s · Guidé</span>
+            </div>
           </li>
 
           <li class="workshop-row" data-category="tools">
-            <span class="workshop-row__num">09</span>
-            <span class="workshop-row__cat">Outils</span>
+            <div class="workshop-row__head">
+              <span class="workshop-row__cat">Outils</span>
+              <span class="workshop-row__num">09</span>
+            </div>
             <h3 class="workshop-row__title">QR Code &amp; Lien WhatsApp</h3>
             <p class="workshop-row__desc">Générer des QR Codes PNG hors ligne (URL, Wi-Fi, message WhatsApp) et ouvrir une discussion sans enregistrer le numéro.</p>
-            <span class="workshop-row__spec">Export PNG · Hors ligne</span>
+            <div class="workshop-row__foot">
+              <span class="workshop-row__spec">Export PNG · Hors ligne</span>
+            </div>
           </li>
 
           <li class="workshop-row" data-category="tools">
-            <span class="workshop-row__num">10</span>
-            <span class="workshop-row__cat">Outils</span>
+            <div class="workshop-row__head">
+              <span class="workshop-row__cat">Outils</span>
+              <span class="workshop-row__num">10</span>
+            </div>
             <h3 class="workshop-row__title">Coffre &amp; Mots de passe</h3>
             <p class="workshop-row__desc">Générateur cryptographique et coffre isolé dans Android Keystore avec verrouillage biométrique et effacement presse-papiers 60 s.</p>
-            <span class="workshop-row__spec">Keystore · Biométrie</span>
+            <div class="workshop-row__foot">
+              <span class="workshop-row__spec">Keystore · Biométrie</span>
+            </div>
           </li>
 
           <li class="workshop-row" data-category="tools">
-            <span class="workshop-row__num">11</span>
-            <span class="workshop-row__cat">Outils</span>
+            <div class="workshop-row__head">
+              <span class="workshop-row__cat">Outils</span>
+              <span class="workshop-row__num">11</span>
+            </div>
             <h3 class="workshop-row__title">Convertisseur local</h3>
             <p class="workshop-row__desc">Convertir 7 devises (XOF, EUR, USD, NGN, GHS, GBP, CAD), unités physiques et fuseaux horaires hors ligne avec taux ajustables.</p>
-            <span class="workshop-row__spec">7 devises · Unités</span>
+            <div class="workshop-row__foot">
+              <span class="workshop-row__spec">7 devises · Unités</span>
+            </div>
           </li>
 
           <li class="workshop-row" data-category="tools">
-            <span class="workshop-row__num">12</span>
-            <span class="workshop-row__cat">Outils</span>
+            <div class="workshop-row__head">
+              <span class="workshop-row__cat">Outils</span>
+              <span class="workshop-row__num">12</span>
+            </div>
             <h3 class="workshop-row__title">Palette &amp; Contraste WCAG</h3>
             <p class="workshop-row__desc">Composer des harmonies de marque et vérifier les ratios de contraste texte/fond selon WCAG 2.2 AA et AAA.</p>
-            <span class="workshop-row__spec">WCAG 2.2 AA / AAA</span>
+            <div class="workshop-row__foot">
+              <span class="workshop-row__spec">WCAG 2.2 AA / AAA</span>
+            </div>
           </li>
 
           <li class="workshop-row" data-category="tools">
-            <span class="workshop-row__num">13</span>
-            <span class="workshop-row__cat">Outils</span>
+            <div class="workshop-row__head">
+              <span class="workshop-row__cat">Outils</span>
+              <span class="workshop-row__num">13</span>
+            </div>
             <h3 class="workshop-row__title">Nettoyeur de texte &amp; Compteur</h3>
             <p class="workshop-row__desc">Supprimer les sauts de ligne parasites issus des PDF, transformer la casse et comparer mots et caractères avant/après.</p>
-            <span class="workshop-row__spec">Nettoyage · Compteurs</span>
+            <div class="workshop-row__foot">
+              <span class="workshop-row__spec">Nettoyage · Compteurs</span>
+            </div>
           </li>
 
           <li class="workshop-row" data-category="tools">
-            <span class="workshop-row__num">14</span>
-            <span class="workshop-row__cat">Outils</span>
+            <div class="workshop-row__head">
+              <span class="workshop-row__cat">Outils</span>
+              <span class="workshop-row__num">14</span>
+            </div>
             <h3 class="workshop-row__title">Pack Fun &amp; Décision</h3>
             <p class="workshop-row__desc">Trancher rapidement avec une roue de décision vectorielle et piocher des accroches commerciales prêtes à copier.</p>
-            <span class="workshop-row__spec">Roue SVG · Accroches</span>
+            <div class="workshop-row__foot">
+              <span class="workshop-row__spec">Roue SVG · Accroches</span>
+            </div>
           </li>
         </ol>
       </div>
     </section>
 
-    <section id="comparatif" class="band band--dark">
+    <section id="comparatif" class="band band--dark" data-reveal>
       <div class="container">
         <div class="section-header">
           <div>
@@ -597,7 +669,7 @@
       </div>
     </section>
 
-    <section id="securite" class="band">
+    <section id="securite" class="band" data-reveal>
       <div class="container">
         <div class="section-header">
           <div>
