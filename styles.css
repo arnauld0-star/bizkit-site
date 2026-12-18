@@ -190,7 +190,7 @@
     position: relative;
     overflow: hidden;
     border-top: 0;
-    padding-block: 64px 80px;
+    padding-block: 34px 52px;
     background: linear-gradient(180deg, #F7F6F2 0%, #FAF9F6 74%, #FFFFFF 100%);
   }
 
@@ -656,7 +656,7 @@
     z-index: 2;
     width: 100%;
     max-width: 304px;
-    min-height: 548px;
+    min-height: 472px;
     background-color: #FFFFFF;
     color: var(--ink-primary);
     border: 7px solid #1E293B;
@@ -1137,42 +1137,6 @@
   .stage-float__badge--amber {
     background-color: var(--brand-amber);
     color: #FFFFFF;
-  }
-
-  @media (min-width: 1080px) {
-    .stage-floats {
-      position: static;
-      margin-top: 0;
-    }
-
-    .stage-float {
-      position: absolute;
-      pointer-events: none;
-    }
-
-    .stage-float--top {
-      top: 18px;
-      right: 0;
-    }
-
-    .stage-float--bottom {
-      bottom: 24px;
-      left: 0;
-    }
-  }
-
-  @media (min-width: 1220px) {
-    .stage-float--top {
-      top: 96px;
-      right: auto;
-      left: calc(50% + 144px);
-    }
-
-    .stage-float--bottom {
-      bottom: 84px;
-      left: auto;
-      right: calc(50% + 144px);
-    }
   }
 
   /* Quote simulator inside 304px phone */
